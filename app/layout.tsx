@@ -2,8 +2,8 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Fresta Checklist — Ordens de Serviço para oficinas',
-  description: 'Checklist e ordens de serviço para oficinas: clientes, veículos, agenda e financeiro.',
+  title: 'Fresta Checklist — Checklist e ordens de serviço',
+  description: 'Plataforma de checklist e ordens de serviço para qualquer operação: oficina, laudo técnico, inspeção, manutenção, construção e limpeza.',
   icons: { icon: '/favicon.ico', apple: '/icon-192.png' },
   manifest: '/manifest.webmanifest',
 };
